@@ -24,7 +24,6 @@ export class UserMapper {
    */
   static toPersistence(user: UserEntity): Record<string, any> {
     return {
-      _id: user.getId(),
       name: user.getName(),
       email: user.getEmail(),
       role: user.getRole(),
